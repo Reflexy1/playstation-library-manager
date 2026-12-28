@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+/build/
+/dist/
+/*.spec
+/config.json
+/Library/
+/Biblioteca/
+PS3/
+/Validation*/
+/Validacao*/
+/data/imported/
+/data/importados/
+*.[rR][aA][pP]
+*.[pP][kK][gG]
+*.part
+*.log
